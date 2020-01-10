@@ -5,6 +5,4 @@ __TOC__
 * '''Github Handle:''' brucosper
 * '''Link to course Repo:''' https://github.com/bcb420-2020/student_brucosper
 == Journal Entries ==
-
-
-== Insights ==
+[[Journal-Entry-1:-Course-Setup]]
