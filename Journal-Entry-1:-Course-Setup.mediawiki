@@ -1,0 +1,20 @@
+__TOC__
+
+== Objectives ==
+* Set up your Student Wiki Page in the repo that you get added to.
+* Start your course journal on your repo wiki.
+* Add links to your wiki and repo to the main Student Wiki page
+* Download and install docker
+* Create a new image and container from the bcb420 Dockerfile
+
+== Progress == 
+* Set up your Student Wiki Page in the repo that you get added to.
+For some reason I wasn't added initially as a member of the "Students" team but this was fixed quickly.
+* Start your course journal on your repo wiki.
+Finished with no problems.
+* Add links to your wiki and repo to the main Student Wiki page
+Finished with no problems.
+* Download and install docker
+Finished with no problems.
+* Create a new image and container from the BCB420 Dockerfile
+Some problems with dependencies, so the <code>docker build</code> command returned with an error, but the image was created successfully.
