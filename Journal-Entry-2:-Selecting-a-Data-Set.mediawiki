@@ -1,0 +1,21 @@
+__TOC__
+
+== Objectives ==
+
+* Choose a dataset of native, healthy human cells or tissue  
+** Choose an interesting experiment  
+** Make sure the coverage is as complete as possible
+** Choose high-quality experiments
+
+== Progress == 
+
+Data set chosen: GSE31729 - Lack of effect in desensitization with intravenous immunoglobulin and rituximab in highly-sensitized patients
+
+* Choose an interesting experiment  
+I suppose interest is relative but as I have chronic kidney disease this experiment feels relevant and interesting to me.
+
+* Make sure the coverage is as complete as possible
+The paper associated with this study states: "Whole blood gene expression profiles were studied by Affymetrix Human 1.0 ST GeneChips before and after treatment." so coverage is high.
+
+* Choose high-quality experiments
+The study is from 2011 using Affymetrix Human 1.0 ST GeneChips, which seem standard.
