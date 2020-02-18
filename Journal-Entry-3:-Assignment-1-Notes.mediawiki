@@ -8,13 +8,17 @@ __TOC__
 
 Since my dataset was from a microarray experiment, I had to find different methods to clean up the data. 
 I used the oligo package, and [https://wiki.bits.vib.be/index.php/Analyze_your_own_microarray_data_in_R/Bioconductor this] page in particular helped a lot. 
+
 I initially assumed the samples were already missing the outliers since there are some apparent discrepancies with the naming of the samples 
 (there are pre-treatment, post-treatment and control samples, and for each there is a paired and non-paired analysis, but some samples only show up on one),
 so I was surprised to see the one outlier I removed.
+
 In order to remove it from the set I had to re-read the files excluding that sample which unfortunately is a bad method, but there seems to be no easy way to 
 remove a sample from a GeneFeatureSet object once it is created.
+
 Some issues were encountered with Docker, where it would simply stop knitting without an error message after a while. From a quick search of this problem it looks like 
 it is caused by Docker running out of memory, but I tried giving it up to 7GB of memory, and it still happened. The document I submitted was knitted with R on my 
 own computer, and I watched the memory usage as it happened, and it didn't jump up enough to justify it stopping when it has less than 8GB, which makes me think it 
 may be something else. 
+
 In the meantime I have switched to a GNU/Linux distribution for other reasons - I haven't tested yet if the problem persists here but hopefully it won't.
