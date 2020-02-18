@@ -6,3 +6,5 @@ __TOC__
 * '''Link to course Repo:''' https://github.com/bcb420-2020/student_brucosper
 == Journal Entries ==
 [[Journal-Entry-1:-Course-Setup]]
+[[Journal-Entry-2:-Selecting-a-Data-Set]]
+[[Journal-Entry-3:-Assignment-1-Nodes]]
