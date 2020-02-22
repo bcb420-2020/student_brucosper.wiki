@@ -1,0 +1,21 @@
+__TOC__
+
+== Objectives ==
+
+* Finish Homework 1  
+
+== Progress == 
+
+* What sort of information does it offer us?
+[http://ncg.kcl.ac.uk/ NCG (Network of Cancer Genes)] contains information about genes involved in cancer. It provides information about the gene's function in cancer,
+what types of cancer it works in, duplicability, network properties (how many other genes it interacts with), gene expression data, pathway function, essentiality, and
+miRNA interactions, as well as providing links to other databases which have information about protein structure, disease mapping, and associated drugs.
+
+* When was it published? Was is published?
+NGC 6.0 (the current version) was [https://genomebiology.biomedcentral.com/articles/10.1186/s13059-018-1612-0 published in 2019 in Genome Biology] by Ciccarelli et al.
+The first version was published in 2010. 
+
+* How is it released? What identifiers does it use?
+The release schedule does not seem to be consistent, but it is up-to-date and actively maintained by the 
+[https://www.crick.ac.uk/research/labs/francesca-ciccarelli Ciccarelli group] 
+NCG allows Gene Symbols, RefSeq Protein Identifier or mRNA Identifier, Ensembl Protein ID, Gene ID, or Transcript ID.

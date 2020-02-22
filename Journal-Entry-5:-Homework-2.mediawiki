@@ -1,0 +1,49 @@
+__TOC__
+
+== Objectives ==
+
+* Finish Homework 2
+
+== Progress == 
+
+*What is the top term returned in each data source?
+
+GO Biological Process: Immune response
+
+Reactome: Immune system
+
+Wiki Pathways: TYROBP causal network
+
+
+*How many genes are in each of the above genesets returned? 
+
+GO:BP Immune Response: 2286
+
+Reactome Immune System: 2146
+
+Wiki Pathways TYROBP causal network: 61
+
+
+*How many genes from our query are found in the above genesets?
+
+GO:BP Immune Response: 280
+
+Reactome Immune System: 217
+
+Wiki Pathways TYROBP causal network: 27
+
+*Change g:profiler settings so that you limit the size of the returned genesets. Make sure the returned genesets are between 5 and 200 genes in size. Did that change the results?
+
+Yes, after changing the size the top results changed for GO:BP and Reactome, but the Wiki Pathways remained the same
+The new results are as follows:
+
+GO BP: Response to interferon-gamma 
+Reactome: Immunoregulatory interactions between a Lymphoid and a non-Lymphoid cell
+WP: TYROBP causal network
+
+*Which of the 4 ovarian cancer expression subtypes do you think this list represents?
+
+Most likely the immunoreactive subtype, since the top terms all have to do with immune responses (TYROBP is a transmembrane protein which contains an immunoreceptor tyrosine-based activation motif)
+
+*The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with in g:profiler?
+Yes, it is found in the GO:BP results, associated with "cellular response to stimulus", "response to stimulus", and "response to stress". 
