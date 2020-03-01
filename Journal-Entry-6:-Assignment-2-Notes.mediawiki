@@ -1,0 +1,17 @@
+__TOC__
+
+== Objectives ==
+
+* Finish Assignment 2
+
+== Progress == 
+
+My dataset contains 3 groups - before treatment, after treatment, and untreated controls. This slightly complicates differential expression analysis, since we can 
+do multiple types of comparisons - after vs. before, after vs control or before vs control. 
+
+The way to fit this when using limma seems to be to create a design matrix using the separate factors. 
+In the paper, in the section "Whole gene expression profiles before and after treatment" we can see that the researchers did exactly this. 
+
+Preliminary DE analysis shows results consistent with the published - genes like CD79a, CD79b, ADAM28, etc. which are mentioned in the paper are present in the top 
+significantly differentially expressed genes. There are also a few unannotated probes ("NA"), which at this point I will remove since I'm unable to map them. 
+Most of these are probably control probes as well as outdated annotations, but it would be interesting to find out which are which. 
