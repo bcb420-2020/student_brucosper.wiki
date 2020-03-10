@@ -1,0 +1,29 @@
+__TOC__
+
+== Objectives ==
+
+* Finish Homework 3
+
+== Progress == 
+
+*Explain the reasons for using each of the above parameters.
+Maximum and minimum geneset sizes are set mostly for performance reasons. Genesets that are too small are filtered out because they're not very reliable.
+Gene set permutation allows GSEA to account and correct for multiple hypothesis testing by permuting genes and attempting to match them in order to create gene sets. 
+
+*What is the top gene set returned for the Mesenchymal sub type? What is the top gene set returned for the Immunoreactive subtype? What is its pvalue, ES, NES and FDR associated with it? How many genes in its leading edge? What is the top gene associated with this geneset?
+
+Top geneset for Mesenchymal: REGULATION OF CELLULAR RESPONSE TO GROWTH FACTOR STIMULUS
+P-value: 0.000
+ES: 0.76
+NES: 2.26
+FDR: 0.000
+Genes in leading edge: 64 
+Top gene associated: MRPL14
+
+Top geneset for Immunoreactive: MITOCHONDRIAL GENE EXPRESSION
+P-value: 0.000
+ES: -0.71
+NES: -2.60
+FDR: 0.000
+Genes in leading edge: 86
+Top gene associated: FBN1
