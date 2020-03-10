@@ -17,6 +17,8 @@ __TOC__
 
 [[Journal-Entry-6:-Assignment-2-Notes]]
 
+[[Journal-Entry-7:-Homework-3]]
+
 [https://htmlpreview.github.io/?https://github.com/bcb420-2020/student_brucosper/blob/master/A1_Pereira_Bruno.html Assignment 1]
 
 [https://htmlpreview.github.io/?https://github.com/bcb420-2020/student_brucosper/blob/master/A2_Pereira_Bruno.html Assignment 2]
